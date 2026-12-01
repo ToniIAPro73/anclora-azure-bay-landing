@@ -135,7 +135,7 @@ Static frontend does not require runtime secrets.
 
 ## 9. Local vs Production Model
 
-LOCAL_RUNTIME_MODEL=STATIC_OR_LOCAL_DEV
+LOCAL_RUNTIME_MODEL=PRODUCTION_BACKED_STATIC
 DO_NOT_CREATE_DEVELOPMENT_DATABASE=true
 
 Runtime, environment, database, migration, QA and Git rules declared in this
